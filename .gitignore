@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+bun.lockb
+
+# Build output
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Claude settings
+.claude/settings.local.json
+
+# Screenshots and debug images
+*.png
+*.jpg
+*.jpeg
+
+# Documentation and notes
+README.md
+*.txt
+
+# Vercel
+.vercel/
+.vercelignore
+vercel.json
+
+# Trae IDE
+.trae/
+
+# Nginx config
+vollna_nginx.conf
+
+# Config files that should not be committed
+validation-results.json
+typecheck_output.txt
+test_indonesia_job.ts
+api_ouput.txt
+filter-crd-brief.md
+filter-crd-simple.md
+filter-optimization-guide.md
+vite-prop-adjustment-plugin.ts
